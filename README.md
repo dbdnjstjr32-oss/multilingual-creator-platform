@@ -2,6 +2,29 @@
 
 A **multilingual creator platform** — a showcase space where designers, developers, 3D artists, and video creators upload their work and get discovered. *“Create. Publish. Be Discovered.”*
 
+<div align="center">
+
+<img src="docs/media/demo.gif" alt="Multilingual Creator Platform 다국어 전환 및 탐색 데모" width="100%" />
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/media/home_ko.png" alt="한국어 랜딩 페이지" width="100%" /><br/>
+      <sub><b>랜딩 히어로 (한국어 · EN · 日本語 · ES)</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/media/categories.png" alt="분야별 크리에이터 카테고리" width="100%" /><br/>
+      <sub><b>7개 분야별 탐색 카테고리</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/media/explore.png" alt="Explore 필터 탐색" width="100%" /><br/>
+      <sub><b>다국어 전환 및 카테고리 필터</b></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 ## Frontend highlights
 
 - **Internationalization** with `next-intl` — four fully translated locales (English · 한국어 · 日本語 · Español) served via `[locale]` routing
